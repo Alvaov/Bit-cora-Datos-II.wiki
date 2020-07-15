@@ -1,6 +1,6 @@
 # Bitácora
 
-Se inicia la clase con un kahoot del contenido anterior
+Se inicia la clase con un kahoot del contenido anterior. Se inicia el tema de algoritmos de compresión
 
 # Apuntes de clase
 
